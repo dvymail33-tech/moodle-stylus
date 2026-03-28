@@ -1,0 +1,445 @@
+/* ==UserStyle==
+@name         Moodle grey theme
+@version      20260327.22.00
+@namespace    tg: @NetNaU
+@license      No License
+==/UserStyle== */
+
+@-moz-document domain("testso.ru") {
+:root {
+    --bg1: #1e1e1e;
+    --bg1code: #252526;
+    --bg2: #2d2d30;
+    --bg3: #111111;
+    --text1: #a9a9a9;
+    --text2: #d4d4d4;
+    --text3: #cccccc;
+    --text4: #ffffff;
+    --text-warm: #f5f0e6;
+    --linktext: #58a6ff;
+    --border-subtle: #3e3e42;
+}
+
+html, body, #page-wrapper, #page, #region-main, #region-main-box, #page-content,
+#topofscroll, .main-inner,
+.bg-white, .bg-light, .bg-gray, .bg-pulse-grey, .primary-navigation,
+.header-bkg,
+.drawer, .modal-content, .card-deck,
+.course-content, .block-region, .dashboard-card-deck,
+.block-header, .block_myoverview > div,[data-region="myoverview"] > div {
+    background-color: var(--bg1) !important;
+    background-image: none !important; 
+    color: var(--text2) !important;
+}
+
+.container-fluid, .container, .bg-transparent,
+.secondary-navigation, nav.moremenu, .navigation, .nav-tabs {
+    background-color: transparent !important;
+    background-image: none !important;
+    border: none !important;
+}
+
+nav.navbar, header.navbar, #header, .navbar-light, .fixed-top, .header-main, .header-menubar,
+#page-header, .page-header-headings, .header-maxwidth {
+    background-color: var(--bg1) !important; 
+    background-image: none !important;
+    border: none !important; 
+    box-shadow: none !important;
+}
+
+#page-header div, #page-header nav, #page-header .page-context-header,
+#page-header .header-bkg, .breadcrumb, #page-navbar {
+    background-color: transparent !important;
+    background-image: none !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+#page-header::before, #page-header::after,
+.page-context-header::before, .page-context-header::after {
+    background-image: none !important;
+    display: none !important;
+}
+
+#page-header, .header-main {
+    border-bottom: none !important;
+}
+
+.navbar-light .navbar-nav .nav-link, .navbar-brand {
+    color: var(--text2) !important;
+}
+
+.usermenu .dropdown-toggle, #user-menu-toggle, 
+.navbar .btn, .navbar-light .navbar-toggler {
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.navbar-brand img, .logo img, img.logo, .navbar-brand svg, #logoimage {
+    filter: invert(1) hue-rotate(260deg) brightness(1.3) contrast(1.2) !important;
+}
+
+.card, .coursebox, .block, .dashboard-card, .generalbox, .activity-item {
+    background-color: var(--bg2) !important;
+    border: 1px solid var(--border-subtle) !important; 
+    border-top: 1px solid var(--border-subtle) !important; 
+    border-radius: 8px !important;
+    box-shadow: none !important;
+}
+
+.card-body, .card-header, .card-footer, .block .header, .block .content,
+.card-title, .block-title, h1, h2, h3, h4, h5, h6,
+.activity-dates, .course-description-item, .activity-information,
+.activity-header, .activity-description, #intro,
+.activity-description .generalbox, .activity-header .generalbox, .activity-description .box {
+    background-color: transparent !important;
+    background-image: none !important;
+    border: none !important;
+}
+
+h1, h2, h3, h4, h5, h6, p, .text-dark, .card-title {
+    color: var(--text2) !important;
+}
+
+.text-muted, .dimmed_text, .categoryname, .text-truncate, .activity-dates, .course-description-item, .small {
+    color: var(--text-warm) !important;
+}
+
+.moremenu .nav-tabs, .moremenu .nav-link, .nav-tabs .nav-link {
+    border: none !important; 
+}
+
+.moremenu .nav-link, .nav-tabs .nav-link {
+    color: var(--text1) !important;
+    padding-bottom: 8px !important;
+    border-bottom: 2px solid transparent !important; 
+}
+
+.moremenu .nav-link.active, .moremenu .nav-link:hover,
+.nav-tabs .nav-link.active, .nav-tabs .nav-link:hover {
+    color: var(--linktext) !important;
+    background-color: transparent !important;
+    border-bottom: 2px solid var(--linktext) !important; 
+}
+
+.form-control, .custom-select, input:not([type="checkbox"]):not([type="radio"]), textarea, select {
+    background-color: var(--bg1) !important;
+    color: var(--text2) !important;
+    border: 1px solid var(--border-subtle) !important;
+    border-radius: 4px !important;
+}
+
+.btn, button, .dropdown-toggle {
+    background-color: var(--bg2) !important;
+    color: var(--text2) !important;
+    border: 1px solid var(--border-subtle) !important;
+}
+
+.btn:hover, button:hover {
+    background-color: var(--border-subtle) !important;
+}
+
+.activityiconcontainer img.activityicon,
+.activityiconcontainer img.icon,
+img.icon, .fa, .icon {
+    filter: brightness(0) saturate(100%) invert(98%) sepia(8%) saturate(455%) hue-rotate(344deg) brightness(104%) contrast(96%) !important;
+    opacity: 1 !important;
+}
+
+.activityiconcontainer {
+    background-color: transparent !important;
+    border: none !important;
+}
+
+a, .footer-link a, .footer a, .breadcrumb a, .page-link {
+    color: var(--linktext) !important;
+    text-decoration: none !important;
+    background-color: transparent !important;
+}
+
+table, .generaltable, .table, .table-striped {
+    --bs-table-accent-bg: transparent !important;
+    --bs-table-striped-bg: transparent !important;
+    --bs-table-active-bg: transparent !important;
+    --bs-table-hover-bg: transparent !important;
+    border-color: var(--border-subtle) !important;
+    background-color: transparent !important;
+}
+
+table tbody tr, 
+table tbody tr:nth-of-type(odd), table tbody tr:nth-of-type(even),
+table tbody tr.r0, table tbody tr.r1,
+table tbody tr.odd, table tbody tr.even,
+.table-striped tbody tr:nth-of-type(odd), .generaltable tbody tr:nth-of-type(odd) {
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+
+table tbody td, table tbody th,
+table tbody tr.r0 td, table tbody tr.r1 td,
+table tbody tr.odd td, table tbody tr.even td,
+.table-striped tbody tr:nth-of-type(odd) td, .table-striped tbody tr:nth-of-type(odd) th,
+.generaltable tbody tr:nth-of-type(odd) td, .generaltable tbody tr:nth-of-type(odd) th {
+    background-color: transparent !important;
+    border-color: var(--border-subtle) !important;
+    color: var(--text2) !important;
+    box-shadow: none !important;
+}
+
+thead th {
+    background-color: var(--bg2) !important;
+    border-color: var(--border-subtle) !important;
+    color: var(--text4) !important;
+}
+
+code {
+    background-color: var(--bg1code) !important;
+}
+
+.badge {
+    background-color: var(--border-subtle) !important;
+    color: var(--text4) !important;
+}
+
+.progress {
+    background-color: var(--bg1) !important;
+    border: 1px solid var(--border-subtle) !important;
+}
+
+#page-footer, .footer-main, .footer-foot, .footer-content-popover, footer {
+    background-color: var(--bg2) !important;
+    background-image: none !important;
+    border: none !important;
+    color: var(--text2) !important;
+}
+
+#page-footer a, .footer-main a {
+    color: var(--linktext) !important;
+}
+
+.courseindex .courseindex-item.pageitem,
+.courseindex .courseindex-item.active {
+    background-color: var(--border-subtle) !important;
+    border-radius: 4px !important;
+}
+
+.courseindex .courseindex-item.pageitem a,
+.courseindex .courseindex-item.pageitem .courseindex-link,
+.courseindex .courseindex-item.active a,
+.courseindex .courseindex-item.active .courseindex-link {
+    color: var(--text4) !important;
+}
+
+.courseindex .courseindex-item:hover,
+.courseindex .courseindex-item:focus {
+    background-color: var(--bg1code) !important;
+    border-radius: 4px !important;
+}
+
+.drawerheader {
+    background-color: var(--bg1) !important;
+    background-image: none !important;
+    border: none !important;
+}
+
+[data-region="right-hand-drawer"], .drawer-right, #message-drawer,
+.message-app, .message-app .header-container, .message-app .body-container, .message-app .footer-container {
+    background-color: var(--bg2) !important; 
+    color: var(--text2) !important;
+    border-color: var(--border-subtle) !important;
+}
+
+.list-group-item {
+    background-color: transparent !important;
+    border-color: var(--border-subtle) !important;
+    color: var(--text2) !important;
+}
+
+.popover-region-container,
+.popover-region-header-container,
+.popover-region-content-container,
+.popover-region-footer-container,
+.dropdown-menu {
+    background-color: var(--bg2) !important;
+    color: var(--text2) !important;
+    border: 1px solid var(--border-subtle) !important;
+}
+
+.content-item-container {
+    background-color: transparent !important;
+    border-bottom: 1px solid var(--border-subtle) !important;
+    color: var(--text2) !important;
+}
+
+.content-item-container:hover, .dropdown-item:hover, .dropdown-item:focus {
+    background-color: var(--border-subtle) !important;
+    color: var(--text4) !important;
+}
+
+.tertiary-navigation, .user-heading, .header-action, .tertiary-navigation .nav-tabs {
+    background-color: var(--bg1) !important;
+    background-image: none !important;
+    border: none !important;
+}
+
+.user-report-container, .grade-report-user {
+    background-color: transparent !important;
+    border: none !important;
+}
+
+.path-grade-report-user .user-grade tbody tr,
+.path-grade-report-user .user-grade tbody tr.r0,
+.path-grade-report-user .user-grade tbody tr.r1,
+.path-grade-report-user .user-grade tbody tr.odd,
+.path-grade-report-user .user-grade tbody tr.even,
+.path-grade-report-user .user-grade tbody tr.category,
+.path-grade-report-user .user-grade tbody tr.heading {
+    background-color: transparent !important;
+}
+
+.path-grade-report-user .user-grade tbody td,
+.path-grade-report-user .user-grade tbody th,
+.path-grade-report-user .user-grade tbody td.b1b,
+.path-grade-report-user .user-grade tbody th.b1b,
+.path-grade-report-user .user-grade tbody td.item,
+.path-grade-report-user .user-grade tbody td.bagd,
+.path-grade-report-user .user-grade tbody td.bagc {
+    background-color: var(--bg1) !important;
+    border-color: var(--border-subtle) !important;
+    color: var(--text2) !important;
+}
+
+.que .info, 
+.que .formulation, 
+.que .outcome, 
+.que .comment {
+    background-color: var(--bg2) !important;
+    border: 1px solid var(--border-subtle) !important;
+    color: var(--text2) !important;
+}
+
+.que.correct .info, .que.correct .formulation,
+.que.incorrect .info, .que.incorrect .formulation,
+.que.partiallycorrect .info, .que.partiallycorrect .formulation,
+.que.notanswered .info, .que.notanswered .formulation {
+    background-color: var(--bg2) !important;
+}
+
+.que .answer div {
+    background-color: transparent !important;
+}
+
+.editor_atto_toolbar, 
+.editor_atto_toolbar_wrap {
+    background-color: var(--bg2) !important;
+    border-color: var(--border-subtle) !important;
+}
+
+.atto_toolbar_row,
+.editor_atto_toolbar div.atto_group {
+    background-color: transparent !important;
+    background-image: none !important;
+    border-color: transparent !important;
+}
+
+.editor_atto_toolbar button,
+.editor_atto_toolbar button.editor_atto_toolbar_button {
+    background-image: none !important;
+    background-color: transparent !important;
+    border-color: transparent !important;
+    color: var(--text2) !important;
+}
+
+.editor_atto_toolbar button:hover,
+.editor_atto_toolbar button:active {
+    background-color: var(--border-subtle) !important;
+}
+
+.editor_atto_toolbar button img.icon {
+    filter: invert(1) opacity(0.8) !important;
+}
+
+.editor_atto_content_wrap, 
+.editor_atto_content, 
+.editor_atto_content.form-control {
+    background-color: var(--bg1) !important;
+    color: var(--text2) !important;
+    border-color: var(--border-subtle) !important;
+}
+
+.course-content ul li.section,
+.course-content .section,
+.course-section,
+.section.main {
+    border: none !important;
+}
+
+#page-login-index, 
+#page-login-index body, 
+#page-login-index #page-wrapper, 
+#page-login-index #page, 
+.login-wrapper {
+    background-color: var(--bg1) !important;
+    background-image: none !important;
+}
+
+.login-container, .logincard {
+    background-color: var(--bg2) !important;
+    border: 1px solid var(--border-subtle) !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+}
+
+.custom-courses-list, 
+.custom-site-expo, 
+#frontpage-available-course-list, 
+#frontpage-category-names {
+    background-color: transparent !important;
+    background-image: none !important;
+    border: none !important;
+    color: var(--text2) !important;
+}
+
+.moodle-dialogue-base .moodle-dialogue-wrap,
+.moodle-dialogue-base .moodle-dialogue-hd,
+.moodle-dialogue-base .moodle-dialogue-bd,
+.moodle-dialogue-base .moodle-dialogue-ft,
+.yui3-panel-content,
+.moodle-dialogue {
+    background-color: var(--bg2) !important;
+    color: var(--text2) !important;
+    border-color: var(--border-subtle) !important;
+    background-image: none !important;
+}
+
+.moodle-dialogue-base .moodle-dialogue-hd {
+    border-bottom: 1px solid var(--border-subtle) !important;
+}
+
+.moodle-dialogue-base .moodle-dialogue-wrap {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5) !important;
+}
+
+.moodle-dialogue-base button.closebutton,
+.moodle-dialogue-base button.yui3-button.closebutton {
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    filter: invert(1) brightness(2) !important; 
+}
+
+.moodle-dialogue-base button.closebutton:hover,
+.moodle-dialogue-base button.yui3-button.closebutton:hover {
+    background-color: transparent !important;
+    opacity: 0.6 !important;
+}
+
+.modal-backdrop, 
+.modal-backdrop.show, 
+.modal-backdrop.in,
+.drawer-backdrop,
+.moodle-dialogue-base .yui3-widget-mask {
+    background-color: transparent !important;
+}
+}
